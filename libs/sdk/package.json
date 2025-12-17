@@ -46,7 +46,7 @@
         "@cbnsndwch/ghl-sdk-webhooks": "workspace:*"
     },
     "devDependencies": {
-        "@types/node": "^20.0.0",
+        "@types/node": "^20.19.27",
         "rimraf": "^6.0.1",
         "typescript": "^5.9.3"
     },
